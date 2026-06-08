@@ -61,6 +61,7 @@ Physics Simulation · GPU-Accelerated Simulation · Reinforcement Learning · De
 
 <!-- AUTO:AWARDS:START -->
 <!-- Auto-generated from lib/profile.ts in son-engr-kr.github.io. Do not edit by hand. -->
+- **MuseHub Track, Music Technology Hackathon, Berklee** — 1st Place
 - **HackPrinceton Spring 2026** — Knot API track, 1st Place ($500)
 - **Precision Neuroscience BCI Hackathon** — 1st Place ($1,000)
 - **Remy Hackathon 2026** — 2nd Place ($1,000)
@@ -75,6 +76,7 @@ Physics Simulation · GPU-Accelerated Simulation · Reinforcement Learning · De
 <!-- Auto-generated from lib/projects.ts in son-engr-kr.github.io. Do not edit by hand. -->
 | Project | Competition | Description |
 |---------|-------------|-------------|
+| [**UNREALTIME**](https://github.com/son-engr-kr/music-hack-beta) | MuseHub Track, Music Technology Hackathon, Berklee — 1st Place | Live AI music workflow that turns rough prompts and messy loops into playable instruments with Magenta RealTime 2. ([Live](https://www.youtube.com/watch?v=y7rdxJb8NYs)) |
 | [**TEKKAL**](https://github.com/son-engr-kr/tekkal) | — | Local-first slide platform where every drag-and-drop maps to structured code. ([Live](https://tekkal.dev)) |
 | [**AsyncPair**](https://github.com/anmemol-beta/ibm-bob-hackathon) | IBM Bob Hackathon — Submitted | Async pair programming across time zones — capture context at every git commit, hand it off, and let an AI stand in for your teammate while they sleep. ([Live](https://ibm-bob-hackathon-two.vercel.app)) |
 | [**Flanner**](https://github.com/son-engr-kr/hackprinceton-beta) | HackPrinceton Spring 2026 — 1st Place ($500) | Turns six months of DoorDash / Uber Eats orders into a weekly home-cooked meal plan, then auto-fills your Amazon Fresh cart. ([Live](https://flanner.health)) |
