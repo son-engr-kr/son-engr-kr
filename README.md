@@ -61,13 +61,13 @@ Physics Simulation · GPU-Accelerated Simulation · Reinforcement Learning · De
 
 <!-- AUTO:AWARDS:START -->
 <!-- Auto-generated from lib/profile.ts in son-engr-kr.github.io. Do not edit by hand. -->
-- **MuseHub Track, Music Technology Hackathon, Berklee** — 1st Place
-- **HackPrinceton Spring 2026** — Knot API track, 1st Place ($500)
-- **Precision Neuroscience BCI Hackathon** — 1st Place ($1,000)
-- **Remy Hackathon 2026** — 2nd Place ($1,000)
-- **LikeLion US 2025 Ideathon** — Winner (Top 3)
-- **[R-BIZ Challenge](https://knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&btin.bbs_cde=28&btin.doc_no=1319988&btin.appl_no=000000&btin.page=1&btin.search_type=&btin.search_text=&popupDeco=false&btin.note_div=row&menu_idx=215)** — Presidential Award, ₩3,000,000 (2019)
-- **National Scholarship for Science and Engineering** — Full Tuition
+- **MuseHub Track, Music Technology Hackathon, Berklee** · 1st Place
+- **HackPrinceton Spring 2026** · Knot API track, 1st Place ($500)
+- **Precision Neuroscience BCI Hackathon** · 1st Place ($1,000)
+- **Remy Hackathon 2026** · 2nd Place ($1,000)
+- **LikeLion US 2025 Ideathon** · Winner (Top 3)
+- **[R-BIZ Challenge](https://knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&btin.bbs_cde=28&btin.doc_no=1319988&btin.appl_no=000000&btin.page=1&btin.search_type=&btin.search_text=&popupDeco=false&btin.note_div=row&menu_idx=215)** · Presidential Award, ₩3,000,000 (2019)
+- **National Scholarship for Science and Engineering** · Full Tuition
 <!-- AUTO:AWARDS:END -->
 
 ### 🚀 Featured Projects
@@ -79,14 +79,15 @@ Physics Simulation · GPU-Accelerated Simulation · Reinforcement Learning · De
 | [**UNREALTIME**](https://github.com/son-engr-kr/music-hack-beta) | MuseHub Track, Music Technology Hackathon, Berklee — 1st Place | Live AI music workflow that turns rough prompts and messy loops into playable instruments with Magenta RealTime 2. ([Live](https://www.youtube.com/watch?v=y7rdxJb8NYs)) |
 | [**Flanner**](https://github.com/son-engr-kr/hackprinceton-beta) | HackPrinceton Spring 2026 — 1st Place ($500) | Turns six months of DoorDash / Uber Eats orders into a weekly home-cooked meal plan, then auto-fills your Amazon Fresh cart. ([Live](https://flanner.health)) |
 | [**BCI Neural Visualization System**](https://github.com/son-engr-kr/H2W-brainstorm-track2) | Precision Neuroscience BCI Hackathon — 1st Place ($1,000) | Real-time guidance for surgeons placing 1024-channel ECoG arrays. |
-| **Trippo** | Remy Hackathon 2026 — 2nd Place ($1,000) | Group travel chat that becomes a film when the trip ends — chat is the planner, photos cluster by EXIF + GPS, one-tap recap reel. ([Live](https://trippo.msagent.ai/)) |
-| [**CoHabitAI**](https://github.com/son-engr-kr/Likelion2025Ideaton-page) | LikeLion US 2025 Ideathon — Winner | Whose turn was it to clean? Who still owes rent? CoHabitAI is an AI manager that coordinates the friction points of shared living — fairly. ([Live](https://hyoungseo.com/Likelion2025Ideaton-page/)) |
+| **Trippo** | Remy Hackathon 2026 — 2nd Place ($1,000) | Group travel chat that becomes a film when the trip ends: chat is the planner, photos cluster by EXIF + GPS, one-tap recap reel. ([Live](https://trippo.msagent.ai/)) |
+| [**CoHabitAI**](https://github.com/son-engr-kr/Likelion2025Ideaton-page) | LikeLion US 2025 Ideathon — Winner | Whose turn was it to clean? Who still owes rent? CoHabitAI is an AI manager that coordinates the friction points of shared living, fairly. ([Live](https://hyoungseo.com/Likelion2025Ideaton-page/)) |
 | [**Booky**](https://github.com/son-engr-kr/booky-yhack) | YHack 2026 — Finalist | Social reading platform with story-branching choices and an AI-generated solar system. |
 | [**MotZip**](https://github.com/son-engr-kr/next-gen-hacks-beta) | Next-Gen Hacks Beta · Spring 2026 — Submitted | Restaurants by voice. Speak what you want, watch a 3D map filter to candidates, then have an AI agent call every restaurant in parallel. ([Live](https://motzip.vercel.app)) |
+| **D4D Anti-Drone** | D4D Hackathon · Korea | A counter-drone command operating picture on Palantir Foundry: live drone tracks in the Ontology, an AIP agent that ranks threats and briefs targets, and a decision-provenance graph, with a human in the loop before any engagement. ([Live](https://d4d.usw-16.palantirfoundry.com)) |
 | [**TEKKAL**](https://github.com/son-engr-kr/tekkal) | — | Local-first slide platform where every drag-and-drop maps to structured code. ([Live](https://tekkal.dev)) |
-| [**AsyncPair**](https://github.com/anmemol-beta/ibm-bob-hackathon) | IBM Bob Hackathon — Submitted | Async pair programming across time zones — capture context at every git commit, hand it off, and let an AI stand in for your teammate while they sleep. ([Live](https://ibm-bob-hackathon-two.vercel.app)) |
-| [**Zerve × ODSC AI Datathon**](https://github.com/anmemol-beta/zerve-odsc-ai-datathon) | Zerve × ODSC AI Datathon | Production-style MLOps pipeline for subscription upgrade prediction — 32 blocks, 5-model ensemble, weekly drift detection, all built inside the Zerve canvas. ([Live](https://anmemol-beta.github.io/zerve-odsc-ai-datathon/)) |
-| [**SegRec**](https://github.com/son-engr-kr/beta-twelvelabs-hackathon) | Video Understanding AI Hackathon | YouTube recommends whole videos; SegRec recommends specific segments — click a chapter in one video and discover similar moments across your entire library. |
+| [**AsyncPair**](https://github.com/anmemol-beta/ibm-bob-hackathon) | IBM Bob Hackathon — Submitted | Async pair programming across time zones: capture context at every git commit, hand it off, and let an AI stand in for your teammate while they sleep. ([Live](https://ibm-bob-hackathon-two.vercel.app)) |
+| [**Zerve × ODSC AI Datathon**](https://github.com/anmemol-beta/zerve-odsc-ai-datathon) | Zerve × ODSC AI Datathon | Production-style MLOps pipeline for subscription upgrade prediction: 32 blocks, 5-model ensemble, weekly drift detection, all built inside the Zerve canvas. ([Live](https://anmemol-beta.github.io/zerve-odsc-ai-datathon/)) |
+| [**SegRec**](https://github.com/son-engr-kr/beta-twelvelabs-hackathon) | Video Understanding AI Hackathon | YouTube recommends whole videos; SegRec recommends specific segments: click a chapter in one video and discover similar moments across your entire library. |
 | [**EchoBoard**](https://github.com/son-engr-kr/auto-ad-virtualcam) | Dream AI Hackathon | A virtual camera that listens to your video call and turns the background behind you into an ad that matches what you're talking about. ([Live](https://hyoungseo.com/auto-ad-virtualcam/)) |
 <!-- AUTO:PROJECTS:END -->
 
