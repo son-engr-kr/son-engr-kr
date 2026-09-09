@@ -96,7 +96,7 @@ Physics Simulation · GPU-Accelerated Simulation · Reinforcement Learning · De
 <!-- AUTO:INDUSTRY:START -->
 <!-- Auto-generated from lib/profile.ts in son-engr-kr.github.io. Do not edit by hand. -->
 **Gachisoft Inc.** — Software Research Engineer (2021 – 2024)
-- Logistics Digital Twin System deployed at two Korea Post sites
+- Logistics Digital Twin System deployed at two Korea Post sites; 3D physics environment and throughput prediction in Unity (C#, Python)
 - 3D vision system for Coupang; PLC integration for real-time control (C++, OpenCV)
 <!-- AUTO:INDUSTRY:END -->
 
