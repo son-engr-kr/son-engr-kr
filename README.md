@@ -53,7 +53,7 @@ Physics Simulation · GPU-Accelerated Simulation · Reinforcement Learning · De
 
 <!-- AUTO:PUBLICATIONS:START -->
 <!-- Auto-generated from lib/profile.ts in son-engr-kr.github.io. Do not edit by hand. -->
-- **[MyoAssist 1.0: An Open-Source Framework for Neuromechanical Simulation of Physical Human-Device Interaction](https://doi.org/10.64898/2026.08.25.746839)**<br/><u>Calder Robbins</u>, <u>**Hyoungseo Son**</u>, Chun Kwang Tan, Cheryl Wang, Roger van Kanten, Massimo Sartori, Guillaume Durandau, Vikash Kumar, Vittorio Caggiano, Seungmoon Song<br/><sub>bioRxiv preprint (2026)</sub>
+- **[MyoAssist 1.0: An Open-Source Framework for Neuromechanical Simulation of Physical Human-Device Interaction](https://doi.org/10.64898/2026.08.25.746839)**<br/><ins>Calder Robbins</ins>, <ins>**Hyoungseo Son**</ins>, Chun Kwang Tan, Cheryl Wang, Roger van Kanten, Massimo Sartori, Guillaume Durandau, Vikash Kumar, Vittorio Caggiano, Seungmoon Song<br/><sub>bioRxiv preprint (2026)</sub>
 - **[Development of a Novel Plastic Hardening Model Based on Random Tree Growth Method](https://doi.org/10.3365/KJMM.2020.58.11.741)**<br/>**Hyoungseo Son**, Young-Gon Kim, Jin-Jae Kim, Young-Suk Kim<br/><sub>Korean Journal of Metals and Materials 58(11), 741–751 (2020)</sub>
 <!-- AUTO:PUBLICATIONS:END -->
 
