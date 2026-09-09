@@ -49,6 +49,14 @@
 Physics Simulation · GPU-Accelerated Simulation · Reinforcement Learning · Deep Learning · Differentiable Simulation
 <!-- AUTO:RESEARCH:END -->
 
+### 📄 Publications
+
+<!-- AUTO:PUBLICATIONS:START -->
+<!-- Auto-generated from lib/profile.ts in son-engr-kr.github.io. Do not edit by hand. -->
+- **[MyoAssist 1.0: An Open-Source Framework for Neuromechanical Simulation of Physical Human-Device Interaction](https://doi.org/10.64898/2026.08.25.746839)**<br/><u>Calder Robbins</u>, <u>**Hyoungseo Son**</u>, Chun Kwang Tan, Cheryl Wang, Roger van Kanten, Massimo Sartori, Guillaume Durandau, Vikash Kumar, Vittorio Caggiano, Seungmoon Song<br/><sub>bioRxiv preprint (2026)</sub>
+- **[Development of a Novel Plastic Hardening Model Based on Random Tree Growth Method](https://doi.org/10.3365/KJMM.2020.58.11.741)**<br/>**Hyoungseo Son**, Young-Gon Kim, Jin-Jae Kim, Young-Suk Kim<br/><sub>Korean Journal of Metals and Materials 58(11), 741–751 (2020)</sub>
+<!-- AUTO:PUBLICATIONS:END -->
+
 <p>&nbsp;</p>
 
 ### Tech Stack
@@ -111,8 +119,8 @@ Physics Simulation · GPU-Accelerated Simulation · Reinforcement Learning · De
 ![Profile Views](https://komarev.com/ghpvc/?username=son-engr-kr&label=Profile%20views&color=4FC3F7&style=flat)
 
 <!--
-  The Education, Research, Highlights, Featured Projects, and Industry
-  Experience sections above are auto-generated from
+  The Education, Research, Publications, Highlights, Featured Projects, and
+  Industry Experience sections above are auto-generated from
   son-engr-kr/son-engr-kr.github.io on every push to portfolio main.
   Source data: lib/profile.ts, lib/projects.ts.
 -->
